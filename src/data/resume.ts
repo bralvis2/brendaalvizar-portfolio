@@ -32,7 +32,7 @@ export const EXPERIENCE = [
   {
     role: 'Junior Web Developer Intern',
     org: 'MFG Tribe',
-    dates: 'Oct 2022 – Oct 2023',
+    dates: 'Fall 2023',
     points: [
       'Built WordPress sites using themes like Avada and Elementor.',
       'Maintained plugins and uploaded new content to keep client sites current and on schedule.',
